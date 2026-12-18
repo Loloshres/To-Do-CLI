@@ -18,6 +18,7 @@
 mono_crash.*
 
 # Build results
+task.json
 [Dd]ebug/
 [Dd]ebugPublic/
 [Rr]elease/
